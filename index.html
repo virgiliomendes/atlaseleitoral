@@ -672,38 +672,38 @@ svg.leaflet-image-layer.leaflet-interactive path {
 :root{
  --ink:#12140F; --paper:#E8E6DD; --paper2:#DEDBD0;
  --rule:#B9B5A6; --rule2:#CBC7BA; --dim:#6E6B5F; --panel:#F2F0E9;
- --hot:#B4402A; --cool:#1F5D72; --gold:#B98A1E;
+ --hot:#B4402A; --cool:#1F5D72; --gold:#B98A1E; --meta:#9A9488;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--paper);color:var(--ink);font-family:Archivo,system-ui,sans-serif;font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}
 .mono{font-family:'IBM Plex Mono',monospace;font-variant-numeric:tabular-nums}
 
-.shell{display:grid;grid-template-columns:238px minmax(0,1fr) 306px;grid-template-rows:auto 1fr;height:100vh}
-header{grid-column:1/-1;display:flex;align-items:baseline;gap:14px;padding:11px 20px;border-bottom:1px solid var(--ink);background:var(--paper)}
+.shell{display:grid;grid-template-columns:240px minmax(0,1fr) 304px;grid-template-rows:auto 1fr;height:100vh}
+header{grid-column:1/-1;display:flex;align-items:baseline;gap:14px;padding:12px 20px;border-bottom:1px solid var(--ink);background:var(--paper)}
 header h1{font-size:15px;font-weight:600;letter-spacing:-.01em}
-header .sub{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--dim);text-transform:uppercase;letter-spacing:.09em}
+header .sub{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--dim);letter-spacing:.01em}
 .sp{flex:1}
 .stamp{font-family:'IBM Plex Mono',monospace;font-size:10px;border:1px solid var(--rule);padding:3px 7px;color:var(--dim);letter-spacing:.06em}
 
 /* escala */
 .scale{display:flex;border:1px solid var(--ink)}
-.scale button{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;background:transparent;border:0;padding:5px 13px;cursor:pointer;color:var(--ink)}
+.scale button{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.01em;background:transparent;border:0;padding:5px 12px;cursor:pointer;color:var(--ink)}
 .scale button+button{border-left:1px solid var(--ink)}
 .scale button.on{background:var(--ink);color:var(--paper)}
 .scale.yr button.on{background:var(--gold);color:var(--ink)}
 .nodata{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;font-family:'IBM Plex Mono',monospace;pointer-events:none;z-index:5}
-.nodata .big{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--hot);font-weight:700}
+.nodata .big{font-size:14px;letter-spacing:0;color:var(--hot);font-weight:500}
 .nodata .sm{font-size:11px;color:var(--dim);margin-top:6px;max-width:300px;line-height:1.5}
-.ynote{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.06em;color:var(--gold);text-transform:uppercase;margin:4px 0 2px}
+.ynote{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.01em;color:var(--gold);margin:4px 0 2px}
 .v.na{color:var(--rule)}
 
-aside{overflow-y:auto;background:var(--panel);padding:15px 13px 40px}
+aside{overflow-y:auto;background:var(--panel);padding:16px 12px 40px}
 aside.l{border-right:1px solid var(--rule)}
 aside.r{border-left:1px solid var(--rule)}
-.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);padding-bottom:6px;margin-bottom:9px;border-bottom:1px solid var(--rule)}
-.grp+.grp{margin-top:22px}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.01em;color:var(--dim);padding-bottom:8px;margin-bottom:8px;border-bottom:1px solid var(--rule)}
+.grp+.grp{margin-top:24px}
 
-.layer{display:flex;align-items:center;gap:8px;padding:5px 6px;cursor:pointer}
+.layer{display:flex;align-items:center;gap:8px;padding:6px 8px;cursor:pointer}
 .layer:hover{background:var(--paper2)}
 .layer.on{background:var(--ink);color:var(--paper)}
 .layer.on .cd{color:var(--paper);opacity:.55}
@@ -720,7 +720,7 @@ input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:2px;
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:13px;height:13px;background:var(--ink);border:2px solid var(--panel);cursor:pointer}
 input[type=range]::-moz-range-thumb{width:13px;height:13px;border-radius:0;background:var(--ink);border:2px solid var(--panel);cursor:pointer}
 select{width:100%;font-family:Archivo,sans-serif;font-size:12px;padding:5px 6px;background:var(--paper);border:1px solid var(--rule);color:var(--ink);border-radius:0}
-button.act{width:100%;font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;background:transparent;border:1px solid var(--ink);color:var(--ink);padding:7px;cursor:pointer;margin-top:6px}
+button.act{width:100%;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.01em;background:transparent;border:1px solid var(--ink);color:var(--ink);padding:8px;cursor:pointer;margin-top:8px}
 button.act:hover{background:var(--ink);color:var(--paper)}
 button.act:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
 .ck{display:flex;gap:7px;align-items:center;cursor:pointer;font-size:12px;padding:3px 0}
@@ -734,21 +734,21 @@ main{position:relative;overflow:hidden;background:repeating-linear-gradient(0deg
 .u.sel{stroke:var(--ink);stroke-width:2}
 .hh{fill:none;stroke:var(--hot);stroke-width:1.6;pointer-events:none}
 
-.legend{position:absolute;left:16px;bottom:16px;background:var(--panel);border:1px solid var(--ink);padding:9px 11px;min-width:196px}
-.legend .t{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+.legend{position:absolute;left:16px;bottom:16px;background:var(--panel);border:1px solid var(--ink);padding:10px 12px;min-width:196px}
+.legend .t{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.01em;color:var(--dim);margin-bottom:6px}
 .ramp{display:flex;height:9px;margin-bottom:3px}
 .ramp span{flex:1}
 .rlb{display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--dim)}
 #tip{position:absolute;pointer-events:none;opacity:0;background:var(--ink);color:var(--paper);padding:6px 9px;font-family:'IBM Plex Mono',monospace;font-size:11px;line-height:1.5;white-space:nowrap;z-index:1000}
 #tip b{font-family:Archivo,sans-serif;font-size:12px;font-weight:600}
-.cnt{position:absolute;right:16px;top:16px;background:var(--panel);border:1px solid var(--ink);padding:8px 11px;font-family:'IBM Plex Mono',monospace;font-size:10px;min-width:110px}
-.cnt .n{font-size:19px;font-weight:600;display:block;line-height:1.2}
-.cnt .l{font-size:9px;color:var(--dim);letter-spacing:.07em;text-transform:uppercase}
-.cnt .d{border-top:1px dotted var(--rule);margin-top:6px;padding-top:6px}
+.cnt{position:absolute;right:16px;top:16px;background:var(--panel);border:1px solid var(--ink);padding:10px 12px;font-family:'IBM Plex Mono',monospace;font-size:11px;min-width:112px}
+.cnt .n{font-size:20px;font-weight:600;display:block;line-height:1.2}
+.cnt .l{font-size:11px;color:var(--dim);letter-spacing:.01em}
+.cnt .d{border-top:1px dotted var(--rule);margin-top:8px;padding-top:8px}
 
-.dos{border:1px solid var(--ink);background:var(--paper);padding:11px;margin-bottom:18px}
+.dos{border:1px solid var(--ink);background:var(--paper);padding:12px;margin-bottom:16px}
 .dos h3{font-size:15px;font-weight:600;letter-spacing:-.01em;line-height:1.25}
-.dos .m{font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em;margin:3px 0 9px}
+.dos .m{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--dim);letter-spacing:.01em;margin:4px 0 8px}
 .dos .empty{color:var(--dim);font-size:12px;padding:16px 0;text-align:center}
 .st{display:flex;justify-content:space-between;align-items:baseline;padding:4px 0;border-bottom:1px dotted var(--rule)}
 .st:last-child{border:0}
@@ -766,7 +766,7 @@ main{position:relative;overflow:hidden;background:repeating-linear-gradient(0deg
 .mg .zr{position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--rule)}
 .mg .vv{font-family:'IBM Plex Mono',monospace;font-size:10px;width:34px;text-align:right;font-weight:500}
 
-.warn{border-left:3px solid var(--gold);background:rgba(185,138,30,.09);padding:7px 9px;font-size:10.5px;line-height:1.55;color:#6B5210}
+.warn{border-left:2px solid var(--gold);background:var(--paper2);padding:8px 10px;font-size:11px;line-height:1.55;color:var(--dim)}
 .rank{font-size:11px}
 .rank div{display:flex;justify-content:space-between;padding:3px 0;border-bottom:1px dotted var(--rule);cursor:pointer}
 .rank div:hover{background:var(--paper2)}
@@ -785,7 +785,7 @@ main{position:relative;overflow:hidden;background:repeating-linear-gradient(0deg
 
 /* ---- perfil do eleitorado ---- */
 .pgrp{margin-bottom:10px}
-.pgrp .pt{display:block;font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--dim);margin-bottom:3px}
+.pgrp .pt{display:block;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.01em;color:var(--dim);margin-bottom:4px}
 
 </style>
 </head>
@@ -1030,7 +1030,7 @@ function updateMeta(){
 /* ---------- dossiê (votação + perfil do eleitorado) ---------- */
 function bar(label,v,col){
   return `<div class="mg"><span class="lb">${label}</span>
-    <span class="bar" style="width:92px"><i style="left:0;width:${Math.round(Math.min(v,100)/100*92)}px;background:${col||'var(--cool)'}"></i></span>
+    <span class="bar" style="width:92px"><i style="left:0;width:${Math.round(Math.min(v,100)/100*92)}px;background:${col||'var(--meta)'}"></i></span>
     <span class="vv">${v}%</span></div>`;
 }
 function dossie(){
@@ -1044,7 +1044,7 @@ function dossie(){
   const sub=SC==='mg'?d.r:`${(d.nm||'')} municípios · ${d.reg||''}`;
   box.html(`
     <h3>${d.n}</h3>
-    <div class="m">${CARGO_LB[CARGO].toUpperCase()} · ${yr} · ${sub}</div>
+    <div class="m">${CARGO_LB[CARGO].charAt(0).toUpperCase()+CARGO_LB[CARGO].slice(1)} · ${yr} · ${sub}</div>
     <div class="st"><span class="k">Eleitores ${yr}</span><span class="v">${(d[efield()]||0).toLocaleString('pt-BR')}</span></div>
     ${c?`<div class="st"><span class="k">Partido mais votado</span><span class="v">${c.win}</span></div>
         <div class="st"><span class="k">% do líder</span><span class="v">${c.winpct}%</span></div>
@@ -1065,11 +1065,11 @@ function dossie(){
   if(p && p.tot){
     prof.html(`
       <div class="pgrp"><span class="pt">Sexo</span>
-        ${bar('Feminino',p.fem,'#8E3B8E')}${bar('Masculino',p.masc,'#1F5D72')}</div>
+        ${bar('Feminino',p.fem,'var(--cool)')}${bar('Masculino',p.masc,'var(--meta)')}</div>
       <div class="pgrp"><span class="pt">Faixa etária</span>
-        ${bar('16–24',p.j18)}${bar('25–44',p.a25)}${bar('45–59',p.a45)}${bar('60+',p.i60,'#B98A1E')}</div>
+        ${bar('16–24',p.j18)}${bar('25–44',p.a25)}${bar('45–59',p.a45)}${bar('60+',p.i60,'var(--cool)')}</div>
       <div class="pgrp"><span class="pt">Escolaridade</span>
-        ${bar('Até alfabetizado',p.analf,'#B4402A')}${bar('Fundamental',p.fund)}${bar('Médio',p.medio)}${bar('Superior',p.sup,'#2E7D32')}</div>
+        ${bar('Até alfabetizado',p.analf,'var(--meta)')}${bar('Fundamental',p.fund)}${bar('Médio',p.medio)}${bar('Superior',p.sup,'var(--cool)')}</div>
       <p style="font-size:9.5px;color:var(--dim);margin-top:6px">Perfil do eleitorado ${yr} · TSE (agregado de seções). Total: ${p.tot.toLocaleString('pt-BR')} eleitores.</p>`);
   } else {
     prof.html(`<div class="dos empty" style="border:0">Perfil detalhado disponível apenas por município (escala Minas Gerais).</div>`);
